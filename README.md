@@ -28,13 +28,13 @@ arquitetura segura.
 Python · FastAPI · Uvicorn · APIs REST · Webhooks
 
 **Inteligência artificial**
-OpenAI API (GPT-4o) · Function calling · Agentes autônomos · Prompt engineering
+Google ADK · Gemini · OpenAI API (GPT-4o) · Function calling · Agentes autônomos · Prompt engineering
 
 **Dados e infraestrutura**
-Supabase (PostgreSQL) · Docker · Git · GitHub
+Supabase (PostgreSQL) · SQLite · Docker · Git · GitHub
 
 **Integrações**
-Evolution API (WhatsApp) · Google Cloud · Google Calendar API
+Evolution API (WhatsApp) · Trello API · Google Cloud · Google Calendar API
 
 ---
 
@@ -55,10 +55,14 @@ busca semântica (RAG). Construído com FastAPI, Supabase/pgvector e OpenAI, com
 atenção à LGPD e às resoluções do CFM.
 `Python` `FastAPI` `Supabase` `OpenAI` `RAG`
 
-**[Restaurante API](https://github.com/teeagohenrique/restaurante-api)**
-API REST de cardápio com CRUD, validação de entrada, tratamento de erros e
-testes de integração. Desenvolvida com Spring Boot, JPA e H2.
-`Java` `Spring Boot` `JPA` `H2` `Maven`
+**[Trello Task Agent — Google ADK](https://github.com/teeagohenrique/trello-task-agent-adk)**
+Sistema multi-agente em Python para organização de tarefas no Trello a partir de
+conversa no `adk web`. Orquestrador central coordenando 5 especialistas
+(contexto, captura, radar somente leitura, fluxo e governança), com trava
+determinística em código para exclusão definitiva, desambiguação de cards por
+ID, filtro de entrada (`before_model_callback`), 100% de cobertura em testes
+unitários e esteira CI/CodeQL/OpenSSF Scorecard (`v1.1.0`).
+`Python` `Google ADK` `Gemini` `Trello API` `Pytest`
 
 ---
 
